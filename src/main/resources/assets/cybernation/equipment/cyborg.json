@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "humanoid": [
+      { "texture": "cybernation:cyborg" }
+    ],
+    "humanoid_leggings": [
+      { "texture": "cybernation:cyborg" }
+    ]
+  }
+}
