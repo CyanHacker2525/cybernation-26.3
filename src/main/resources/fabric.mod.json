@@ -15,6 +15,9 @@
 	"icon": "assets/cybernation/icon.png",
 	"environment": "*",
 	"entrypoints": {
+		"client": [
+			"com.cyanhacker.cybernation.CybernationClient"
+		]
 		"main": [
 			"cyborg.cybernation.Cybernation"
 		],
