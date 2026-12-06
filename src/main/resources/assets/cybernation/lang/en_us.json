@@ -1,0 +1,14 @@
+{
+  "item.cybernation.raygun": "Raygun",
+  "item.cybernation.energy_cell": "Energy Cell",
+  "item.cybernation.raw_cyberium": "Raw Cyberium",
+  "item.cybernation.raygun_upgrade": "Raygun Upgrade",
+  "item.cybernation.cyborg_helmet": "Cyborg Helmet",
+  "item.cybernation.cyborg_chestplate": "Cyborg Chestplate",
+  "item.cybernation.cyborg_leggings": "Cyborg Leggings",
+  "item.cybernation.cyborg_boots": "Cyborg Boots",
+  "item.cybernation.evil_robot_spawn_egg": "Evil Robot Spawn Egg",
+  "block.cybernation.mechanic_table": "Mechanic Table",
+  "block.cybernation.cyber_ore": "Cyber Ore",
+  "entity.cybernation.evil_robot": "Evil Robot"
+}
