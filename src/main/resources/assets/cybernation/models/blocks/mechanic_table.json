@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "cybernation:block/mechanic_table_front",
+    "north": "cybernation:block/mechanic_table_front",
+    "south": "cybernation:block/mechanic_table_side",
+    "east": "cybernation:block/mechanic_table_side",
+    "west": "cybernation:block/mechanic_table_side",
+    "up": "cybernation:block/mechanic_table_top",
+    "down": "cybernation:block/mechanic_table_side"
+  }
+}
