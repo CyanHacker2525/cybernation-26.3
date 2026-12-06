@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "cybernation:item/cyborg_helmet"
+    "model": "cybernation:item/cyborg_leggings"
   }
 }
